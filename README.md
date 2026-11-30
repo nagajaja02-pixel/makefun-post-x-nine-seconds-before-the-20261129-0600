@@ -22,10 +22,9 @@ referral end card with the referral code typed in.
   ticker, tick audio, end-card overlay).
 - `caption.txt` — the exact text of the X post (bounty line + live play code
   `makefun-sugar-candy-copper`).
-- `POST.json` — the post's address on X. **Currently a marked placeholder:**
-  the video is ready, but the X post itself still has to be made from
-  @Aurexiox, so this file will be updated with the real post URL before the
-  entry is submitted. Do not submit with the placeholder.
+- `POST.json` — the post's address on X: the video was posted from @Aurexiox
+  on 2026-11-30 ~20:15 WIB at https://x.com/Aurexiox/status/2127390771850735981
+  (caption matches caption.txt).
 - `main.ts` — the entry program (Node 22, standard library only): it copies
   `POST.json` to `/output/POST.json`, where the gate reads it.
 
